@@ -23,7 +23,7 @@ var PRODUCTS = [
     price: 285,
     sizes: ["38", "40", "42", "44", "46"],
     colors: ["أسود", "كحلي"],
-    images: ["set-1.jpg", "set-2.jpg", "set-3.jpg"]
+    images: ["IMG-20261219-WA0015.jpg", "IMG-20261219-WA0016.jpg", "IMG-20261219-WA0017.jpg"]
   },
   {
     name: "فستان طويل (جلباب)",
@@ -31,6 +31,6 @@ var PRODUCTS = [
     price: 180,
     sizes: ["38", "40", "42", "44"],
     colors: ["خمري", "أسود", "بني", "بيج", "زيتي", "سكني"],
-    images: ["dress-1.jpg", "dress-2.jpg", "dress-3.jpg"]
+    images: ["IMG-20261219-WA0002.jpg", "IMG-20261219-WA0003.jpg", "IMG-20261219-WA0006.jpg"]
   }
 ];
