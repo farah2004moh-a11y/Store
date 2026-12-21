@@ -1,5 +1,5 @@
 var STORE = {
-  name: "Farah Mohamed",
+name: "Royal Wardrobe",
   tagline: "أزياء نسائية أنيقة",
   phone: "970594478055",
   currency: "شيكل"
