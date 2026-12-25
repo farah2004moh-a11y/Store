@@ -36,7 +36,7 @@ var PRODUCTS = [
     colors: ["نيلي", "أسود"],
     images: ["Screenshot_٢٠٢٦١٢٢٠_١٣٤٠٣٣_Gallery.jpg", "IMG-20261220-WA0008.jpg"]
   },
-  {
+    {
     name: "طقم قطعتين",
     desc: "جاكيت مبطن قماش شموا + تنورة جلد نوع أول كلوش عريض",
     price: 285,
