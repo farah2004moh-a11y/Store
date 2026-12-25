@@ -26,7 +26,7 @@ var PRODUCTS = [
     price: 380,
     sizes: ["36", "38", "40", "42", "44", "46", "48"],
     colors: ["خمري وذهبي", "أسود وفضي"],
-    images: ["IMG-20261225-WA0004.jpg", "IMG-20261225-WA0002.jpg", "IMG-20261225-WA0003.jpg", "IMG-20261225-WA0000.jpg", "IMG-20261225-WA0001.jpg"]
+        images: ["IMG-20261225-WA0004.jpg", "IMG-20261225-WA0002.jpg", "IMG-20261225-WA0003.jpg", "IMG-20261225-WA0000.jpg"] "IMG-20261225-WA0003.jpg", "IMG-20261225-WA0000.jpg", "IMG-20261225-WA0001.jpg"]
   },
   {
     name: "فستان سهرة",
